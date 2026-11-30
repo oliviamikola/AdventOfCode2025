@@ -1,9 +1,9 @@
-from Constants.filenames import DAY01_SMALL_DATA, DAY01_LARGE_DATA
-from Day01.Day01_Implementation import Day01
+from Constants.filenames import DAY02_SMALL_DATA, DAY02_LARGE_DATA
+from Day02.Day02_Implementation import Day02
 
 def test_small_part01():
-    day = Day01(DAY01_SMALL_DATA)
-    assert day.part01() == 3
+    day = Day02(DAY02_SMALL_DATA)
+    assert day.part01() == 1227775554
 
 def test_large_part01():
     day = Day01(DAY01_LARGE_DATA)
